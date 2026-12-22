@@ -42,7 +42,7 @@ steps:
       containerRegistry: 'ExpenseFlow-ACR-Connection'
       repository: 'expense-flow-api'
       command: 'buildAndPush' 
-      Dockerfile: '$(Build.SourceDirectory)/Dockerfile'
+      Dockerfile: '$Dockerfile'
       buildContext: '$(Build.SourcesDirectory)'
       tags: |
         latest 
