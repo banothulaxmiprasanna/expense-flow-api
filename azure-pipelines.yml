@@ -36,3 +36,14 @@ steps:
       docker logs expense-api
       curl --fail http://localhost:8000/openapi.json
     displayName: 'Test Docker Container'    
+  - task: Docker@2
+    displayName:'Build and Push Image to ACR'
+    inputs:
+      containerRegistry: 'ExpenseFlow-ACR-Connection'
+      repository: 'expense-flow-api'
+      command: 'buildAndPush'
+      Dockerfile:'$(Build.SourcesDirectory)/Dockerfile'
+      buildContext:'$(Build.SourcesDirectory)'
+      tags:|
+        latest
+        $(Build.BuildId)
