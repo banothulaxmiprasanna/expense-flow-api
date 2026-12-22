@@ -51,5 +51,5 @@ steps:
         echo "check repository files"
         pwd
         ls -la 
-        find . -iname '*dockerfile'
+        find . -iname '*dockerfile*'
     displayName: 'check Dockerfile Location'    
