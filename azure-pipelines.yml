@@ -18,6 +18,15 @@ steps:
   - script: |
       python -m compileall -q .
     displayName: 'Check Python Syntax'
+
   - script: |
       python -m pytest tests.py -v
     displayName: 'Run Automated Tests'
+
+  - script: |
+      docker build -t expense-flow-api:latest .
+    displayName: 'Build Docker Image'
+
+  - script: |
+      docker images expense-flow-api
+    displayName: 'Verify Docker Image'
