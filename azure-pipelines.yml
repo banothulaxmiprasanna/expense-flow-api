@@ -47,3 +47,9 @@ steps:
       tags: |
         latest 
         $(Build.BuildId)
+  - script: | 
+        echo "check repository files"
+        pwd
+        ls -la 
+        find . -iname '*dockerfile'
+    displayName: 'check Dockerfile Location'    
