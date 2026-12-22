@@ -30,3 +30,9 @@ steps:
   - script: |
       docker images expense-flow-api
     displayName: 'Verify Docker Image'
+  - script: |
+      docker run -d --name expense-api -p 8000:8000 expense-flow-api:latest
+      sleep 10
+      docker logs expense-api
+      curl --fail http://localhost:8000/openapi.json
+    displayName: 'Test Docker Container'    
