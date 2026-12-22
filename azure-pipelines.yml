@@ -42,8 +42,8 @@ steps:
       containerRegistry: 'ExpenseFlow-ACR-Connection'
       repository: 'expense-flow-api'
       command: 'buildAndPush' 
-      Dockerfile: '$Dockerfile'
-      buildContext: '$(Build.SourcesDirectory)'
+      Dockerfile: 'Dockerfile'
+      buildContext: '.'
       tags: |
         latest 
         $(Build.BuildId)
