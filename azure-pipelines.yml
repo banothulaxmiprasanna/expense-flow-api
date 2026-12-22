@@ -19,5 +19,5 @@ steps:
       python -m compileall -q .
     displayName: 'Check Python Syntax'
   - script: |
-      python -m pytest test.py -v
+      python -m pytest tests.py -v
     displayName: 'Run Automated Tests'
