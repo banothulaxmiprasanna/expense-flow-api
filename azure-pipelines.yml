@@ -52,4 +52,6 @@ steps:
         pwd
         ls -la 
         find . -iname '*dockerfile*'
+    displayName: 'Check Dockerfile Location'
+    condition: always()    
         
