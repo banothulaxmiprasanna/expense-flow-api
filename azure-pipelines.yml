@@ -45,7 +45,7 @@ steps:
       Dockerfile: 'Dockerfile'
       buildContext: '.'
       tags: |
-        latest 
+        latest
         $(Build.BuildId)
   - script: | 
         echo "check repository files"
