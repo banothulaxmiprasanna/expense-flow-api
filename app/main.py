@@ -76,7 +76,7 @@ Smart Employee Expense Reimbursement System.
 @app.get("/", tags=["Health"])
 def root():
     return {
-        "message": "ExpenseFlow API is running",
+        "message": "ExpenseFlow API deployed using Azure DevOps CI/CD",
         "environment": settings.ENVIRONMENT,
         "debug": settings.DEBUG,
     }
