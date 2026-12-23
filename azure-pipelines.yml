@@ -58,6 +58,6 @@ steps:
     displayName: 'Deploy Expense Flow API to Azure'
     inputs:
       azureSubscription: 'expenseflow-azure-connection'
-      appName: 'expense-flow-api-lp'
+      appName: 'expense-flow-api'
       containers: 'expenseflowapi.azurecr.io/expense-flow-api:$(Build.BuildId)'
         
