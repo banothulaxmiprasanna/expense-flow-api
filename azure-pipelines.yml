@@ -54,4 +54,10 @@ steps:
         find . -iname '*dockerfile*'
     displayName: 'Check Dockerfile Location'
     condition: always()    
+  - task: AzureWebAppContainer@1
+    displayName: 'Deploy Expense Flow API to Azure'
+    inputs:
+      azureSubscription: 'expenseflow-azure-connection'
+      appName: 'expense-flow-api-lp'
+      containers: 'expenseflowapi.azurecr.io/expense-flow-api:$(Build.BuildId)'
         
